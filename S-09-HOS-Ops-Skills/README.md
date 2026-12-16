@@ -1,6 +1,6 @@
 # HOS Operations Skill Suite
 
-> HOS（Hyacinth Open Security）生态运营工具集 — 9 个专用 Skill 覆盖从内容生产、社区运营到微商技术服务的全链路。
+> HOS（Hyacinth Open Security）生态运营工具集 — 8 个专用 Skill 覆盖内容生产、社区运营到品牌守护的全链路。
 
 ## Skill 总览
 
@@ -14,7 +14,6 @@
 | **hos-roadmap-gen** | 月度 Roadmap 生成 | roadmap、路线图、月度计划 | `output/roadmap/` |
 | **hos-demo-script** | Demo 视频脚本 | demo、演示、录屏、GIF | `output/demos/` |
 | **hos-brand-guard** | 品牌一致性守护 | 品牌、一致性、生态图、命名 | `output/brand/` |
-| **hos-micro-biz** | 微商技术服务运营 | 微商、接单、私域、闲鱼、技术服务 | `output/micro-biz/` |
 
 ## 内容生产流水线
 
@@ -48,20 +47,6 @@ hos-brand-guard（品牌一致性检查）
 持续活跃 → 新贡献者 → 下一轮开发
 ```
 
-## 微商技术服务运营流水线
-
-```
-hos-micro-biz（服务设计 + 定价 + 获客文案）
-        ↓
-┌───────┼───────┐
-↓       ↓       ↓
-朋友圈  闲鱼   小红书/社群
-        ↓
-  客户咨询 → 需求确认 → 报价 → 交付
-        ↓
-  hos-content-adapt（案例包装 → 多平台分发）
-```
-
 ## 推荐使用节奏
 
 | 频率 | Skill | 说明 |
@@ -74,7 +59,6 @@ hos-micro-biz（服务设计 + 定价 + 获客文案）
 | **每月** | hos-roadmap-gen | 生成月度 Roadmap + 上月回顾 |
 | **每月** | hos-community-ops | 创建 good first issue、更新 Discussion |
 | **每季度** | hos-brand-guard | 全面品牌一致性检查 |
-| **持续** | hos-micro-biz | 微商技术服务接单、获客、交付全流程 |
 
 ## 覆盖的传播矩阵
 
@@ -88,7 +72,6 @@ hos-micro-biz（服务设计 + 定价 + 获客文案）
 | 社交平台 | X/Twitter / LinkedIn | content-adapt |
 | 视频平台 | Bilibili / YouTube | demo-script, content-adapt |
 | AI 生态 | HuggingFace / ModelScope | content-adapt |
-| 微商/私域 | 微信朋友圈 / 社群 / 闲鱼 / 小红书 | micro-biz, content-adapt |
 
 ## 目录结构
 
@@ -103,7 +86,6 @@ hos-skills/
 ├── hos-roadmap-gen.md
 ├── hos-demo-script.md
 ├── hos-brand-guard.md
-├── hos-micro-biz.md             ← 微商技术服务运营
 └── output/
     ├── weekly/                  ← 周报输出
     ├── devlog/                  ← 技术日志输出
@@ -112,12 +94,7 @@ hos-skills/
     ├── community/               ← 社区运营内容输出
     ├── roadmap/                 ← Roadmap 输出
     ├── demos/                   ← 视频脚本输出
-    ├── brand/                   ← 品牌检查报告输出
-    └── micro-biz/               ← 微商技术服务输出
-        ├── catalog/             ← 服务目录和定价
-        ├── marketing/           ← 获客文案
-        ├── templates/           ← 沟通模板和 SOP
-        └── orders/              ← 订单和财务模板
+    └── brand/                   ← 品牌检查报告输出
 ```
 
 ## 仓库路径配置
