@@ -1,18 +1,18 @@
 ---
 name: HOS-Ops-Skills
-description: "HOS 生态运营技能集 — 9 个专用 Skill 覆盖从内容生产、社区运营到微商技术服务的全链路"
+description: "HOS 生态运营技能集 — 8 个专用 Skill 覆盖内容生产、社区运营到品牌守护的全链路"
 license: MIT
 metadata:
   author: HOS Team
   version: "1.0.0"
-  tags: [operations, weekly-update, dev-log, release-notes, content-adapt, community, roadmap, demo, brand, micro-biz]
+  tags: [operations, weekly-update, dev-log, release-notes, content-adapt, community, roadmap, demo, brand]
   category: operations
   risk-level: low
 ---
 
 # HOS-Ops-Skills：HOS 生态运营技能集
 
-> 9 个专用 Skill 覆盖内容生产、社区运营、品牌守护、微商技术服务的全链路。用户只需描述意图，系统自动路由到对应 Skill。
+> 8 个专用 Skill 覆盖内容生产、社区运营与品牌守护的全链路。用户只需描述意图，系统自动路由到对应 Skill。
 
 ---
 
@@ -28,7 +28,6 @@ metadata:
 | 生成 Roadmap | `hos-roadmap-gen` | "roadmap"、"路线图"、"月度计划" | [hos-roadmap-gen.md](hos-roadmap-gen.md) |
 | 生成 Demo 脚本 | `hos-demo-script` | "demo"、"演示"、"录屏"、"视频脚本" | [hos-demo-script.md](hos-demo-script.md) |
 | 品牌一致性检查 | `hos-brand-guard` | "品牌"、"一致性"、"生态图" | [hos-brand-guard.md](hos-brand-guard.md) |
-| 微商技术服务运营 | `hos-micro-biz` | "微商"、"接单"、"私域"、"技术服务" | [hos-micro-biz.md](hos-micro-biz.md) |
 
 **路由规则**：
 1. 意图明确 → 直接激活对应 Skill
@@ -69,20 +68,6 @@ hos-brand-guard（品牌一致性检查）
 持续活跃 → 新贡献者 → 下一轮开发
 ```
 
-## 微商技术服务流水线
-
-```
-hos-micro-biz（服务设计 + 定价 + 获客文案）
-        ↓
-┌───────┼───────┐
-↓       ↓       ↓
-朋友圈  闲鱼   小红书/社群
-        ↓
-  客户咨询 → 需求确认 → 报价 → 交付
-        ↓
-  hos-content-adapt（案例包装 → 多平台分发）
-```
-
 ---
 
 ## 推荐使用节奏
@@ -97,7 +82,6 @@ hos-micro-biz（服务设计 + 定价 + 获客文案）
 | **每月** | hos-roadmap-gen | 生成月度 Roadmap + 上月回顾 |
 | **每月** | hos-community-ops | 创建 good first issue、更新 Discussion |
 | **每季度** | hos-brand-guard | 全面品牌一致性检查 |
-| **持续** | hos-micro-biz | 微商技术服务接单、获客、交付全流程 |
 
 ---
 
