@@ -41,12 +41,10 @@ HOS Skill Workflow 是一个面向 AI Agent、AI IDE、Claude Code、Codex、Cur
 | S-05 | [HOS-XRG-Loop](S-05-HOS-XRG-Loop/) | Shell | 自稳定工程系统：目标动态调节 + 价值密度控制 + 现实反馈闭环 | [CLAUDE.md](S-05-HOS-XRG-Loop/CLAUDE.md) |
 | S-06 | [HOS-Fuck-Demo](S-06-HOS-Fuck-Demo/) | Markdown | AI 内容工业流水线：全自动输出内容包+PPT+音频+视频+项目注册 | [README](S-06-HOS-Fuck-Demo/README.md) |
 | S-07 | [HOS-IP-Writing](S-07-HOS-IP-Writing/) | Markdown | 知识产权写作系统：论文、专利、软著、书籍、博客、润色六大场景 | [README](S-07-HOS-IP-Writing/README.md) |
-| S-08 | [HOS-Micro-Biz](S-08-HOS-Micro-Biz/) | Markdown | 微商技术服务运营：服务设计 + 定价策略 + 获客文案 + 客户沟通 SOP + 订单管理 + 风控合规 | [README](S-08-HOS-Micro-Biz/README.md) |
 | S-09 | [HOS-Ops-Skills](S-09-HOS-Ops-Skills/) | Markdown | HOS 生态运营工具集：周报/日志/Release Notes/多平台适配/社区运营/品牌守护/微商运营 | [README](S-09-HOS-Ops-Skills/README.md) |
 | S-10 | [HOS-GH-ContribOS](S-10-HOS-GH-ContribOS/) | Markdown | GitHub 贡献操作系统：从项目创建到 PR 合并的完整开源贡献生命周期，双引擎 + 六角色视图 + 经验循环 | [README](S-10-HOS-GH-ContribOS/README.md) |
 | S-11 | [HOS-Paper-RedTeam](S-11-HOS-Paper-RedTeam/) | Markdown | 论文红队系统（HOS论文鞭尸局）：发现→审计→攻击→修复→研究机会，毒舌点评 + RVE 漏洞编号 | [README](S-11-HOS-Paper-RedTeam/README.md) |
 | S-12 | [HOS-Critic-Review](S-12-HOS-Critic-Review/) | TypeScript | 六维批判式评审引擎：七 Agent 流水线 + 泛化语义切片 + 证据驱动六维评分 + MCP server | [README](S-12-HOS-Critic-Review/README.md) |
-| S-13 | [HOS-ArgoPreset](S-13-HOS-ArgoPreset/) | TypeScript | ARGO × 天琴座创意写作预设系统：13种风格 + 5级NSFW + 5级CoT + ARGO五层智能体 + 增强破限 | [README](S-13-HOS-ArgoPreset/README.md) |
 | S-14 | [HOS-UB-Translation](S-14-HOS-UB-Translation/) | Python | 英→中翻译交付流水线：6 类 docx 版本（保留原格式/专业排版/中英对照/摘要/简化/润色）+ PDF + Upwork 合规（脱敏/ZipCrypto 加密打包/Cover Letter） | [README](S-14-HOS-UB-Translation/README.md) |
 | X-00 | [HOS-Chara-Sequence](X-00-HOS-Chara-Sequence/) | Python | ComfyUI 角色立绘序列生成：场景配置驱动 + 逐帧平滑渐进（成长/进化/变身）+ PNG 序列输出 | [README](X-00-HOS-Chara-Sequence/README.md) |
 
@@ -118,12 +116,10 @@ HOS_SKILL_WORKFLOW/
 ├── S-05-HOS-XRG-Loop/            # 自稳定工程系统 (Shell)
 ├── S-06-HOS-Fuck-Demo/           # AI 内容工业流水线
 ├── S-07-HOS-IP-Writing/          # 知识产权写作系统
-├── S-08-HOS-Micro-Biz/           # 微商技术服务运营
 ├── S-09-HOS-Ops-Skills/          # HOS 生态运营工具集
 ├── S-10-HOS-GH-ContribOS/        # GitHub 贡献操作系统
 ├── S-11-HOS-Paper-RedTeam/       # 论文红队系统（HOS论文鞭尸局）
 ├── S-12-HOS-Critic-Review/       # 六维批判式评审引擎（HOS-Critic-Review）
-├── S-13-HOS-ArgoPreset/          # ARGO × 天琴座创意写作预设系统（13风格+5级NSFW+五层智能体+增强破限）
 ├── S-14-HOS-UB-Translation/      # 英→中翻译交付流水线
 ├── .github/workflows/ci.yml    # CI 配置
 └── LICENSE                    # AGPLv3 许可证
